@@ -1,0 +1,29 @@
+frontend/tests/right-click-pan.test.tsx
+  s_08cdf752d1845b::t_31b842ee05726d 1-9,16-24,27-30,40,42-50,54,56-57,59-60,62-63,65,67-68,71-336
+  s_08cdf752d1845b::t_af7da35550561f 10-15,25-26,31-39,41,51-53,55,58,61,64,66,69-70
+frontend/src/index.css
+  s_08cdf752d1845b::t_a3b7e3dbe505a6 250-255
+frontend/src/pages/Editor.tsx
+  s_08cdf752d1845b::t_82b13ad3c5e599 115
+  s_08cdf752d1845b::t_0892113c77cbc6 27
+frontend/src/pages/editor/useRightClickPan.ts
+  s_08cdf752d1845b::t_041fc113670dde 1-16
+frontend/src/pages/editor/rightClickPan.ts
+  s_08cdf752d1845b::t_4bbb51072dbac5 1-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1a1f372a3560f1de0e8b3621cdd5592f4d37e6ee",
+  "prompts": {},
+  "sessions": {
+    "s_08cdf752d1845b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "c26cc84e-5353-4e79-aa89-f1cf62abee69",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Nikos Kleido <38701996+nklido@users.noreply.github.com>"
+    }
+  }
+}
