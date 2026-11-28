@@ -247,3 +247,9 @@ html.dark body {
 .dark .drawing-preview [data-preview-raster="true"] {
   filter: invert(100%) hue-rotate(180deg) saturate(1.25);
 }
+
+/* Right-click drag is panning the editor canvas (see rightClickPan.ts). */
+.rclick-panning,
+.rclick-panning * {
+  cursor: grabbing !important;
+}
